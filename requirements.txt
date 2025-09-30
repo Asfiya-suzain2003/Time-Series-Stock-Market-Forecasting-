@@ -1,0 +1,10 @@
+pip install -r requirements.txt
+pandas
+numpy
+matplotlib
+pip instal seaborn
+statsmodels
+scikit-learn
+prophet
+keras
+tensorflow
